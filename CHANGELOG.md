@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/dnpm-dip/http-polling-module/compare/v1.2.0...v1.2.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* Updated base docker image to amazoncorretto:21 ([2d63c76](https://github.com/dnpm-dip/http-polling-module/commit/2d63c76852131852882990a1da4bea02879a0b64))
+
 ## [1.2.0](https://github.com/dnpm-dip/http-polling-module/compare/v1.1.0...v1.2.0) (2025-03-07)
 
 
